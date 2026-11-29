@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://github.com/aelbassuony/download-manager/releases/latest/download/DownloadManager-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows%2010%20%2F%2011-2f81f7?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
   <a href="https://github.com/aelbassuony/download-manager/releases/latest"><img src="https://img.shields.io/github/v/release/aelbassuony/download-manager?style=for-the-badge&label=version" alt="Latest version"></a>
+  <a href="https://www.virustotal.com/gui/file/91dfdda7885deeab6ccf813fa3c5b53e63b1311291572d063b6fa6b771e24440"><img src="https://img.shields.io/badge/VirusTotal-59%20of%2060%20clean-3fb950?style=for-the-badge" alt="VirusTotal: 59 of 60 clean"></a>
 </p>
 
 <p align="center"><img src="images/demo.gif" alt="Download Manager: video button, quality menu and download" width="880"></p>
@@ -35,6 +36,8 @@
 3. Leave **Start Download Manager** ticked at the end. The **Add to browsers** guide opens and walks you through each browser on your PC (about 30 seconds per browser).
 
 <p align="center"><img src="images/add-to-browsers.png" alt="Add to browsers guide" width="560"></p>
+
+**Is it safe?** The 4.2.0 installer was scanned on [VirusTotal](https://www.virustotal.com/gui/file/91dfdda7885deeab6ccf813fa3c5b53e63b1311291572d063b6fa6b771e24440): 59 of 60 antivirus engines found nothing. One engine (Gridinsoft) shows a generic "PUP" label, which it commonly gives to unsigned installers built with NSIS. You can check the file you downloaded against the SHA-256 in the release's `SHA256SUMS`.
 
 **Works with:** Chrome, Edge, Brave, Opera, Vivaldi · **Requires:** Windows 10 or 11 (64-bit)
 
