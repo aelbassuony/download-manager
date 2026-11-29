@@ -3,7 +3,6 @@
 <p align="center">
   <a href="https://github.com/aelbassuony/download-manager/releases/latest/download/DownloadManager-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows%2010%20%2F%2011-2f81f7?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
   <a href="https://github.com/aelbassuony/download-manager/releases/latest"><img src="https://img.shields.io/github/v/release/aelbassuony/download-manager?style=for-the-badge&label=version" alt="Latest version"></a>
-  <a href="https://github.com/aelbassuony/download-manager/releases"><img src="https://img.shields.io/github/downloads/aelbassuony/download-manager/total?style=for-the-badge" alt="Downloads"></a>
 </p>
 
 <p align="center"><img src="images/demo.gif" alt="Download Manager: video button, quality menu and download" width="880"></p>
