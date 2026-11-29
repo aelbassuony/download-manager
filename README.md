@@ -1,23 +1,43 @@
-# Download Manager
+<h1 align="center">Download Manager</h1>
+<p align="center"><b>A free IDM alternative for Windows.</b><br>Download videos from websites and take over every browser download. Fast, resumable, no admin rights.</p>
+<p align="center">
+  <a href="https://github.com/aelbassuony/download-manager/releases/latest/download/DownloadManager-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows%2010%20%2F%2011-2f81f7?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://github.com/aelbassuony/download-manager/releases/latest"><img src="https://img.shields.io/github/v/release/aelbassuony/download-manager?style=for-the-badge&label=version" alt="Latest version"></a>
+  <a href="https://github.com/aelbassuony/download-manager/releases"><img src="https://img.shields.io/github/downloads/aelbassuony/download-manager/total?style=for-the-badge" alt="Downloads"></a>
+</p>
 
-A free download manager for Windows, in the spirit of IDM.
+<p align="center"><img src="images/demo.gif" alt="Download Manager: video button, quality menu and download" width="880"></p>
 
-## What it does
+## Features
 
 - **Download videos from websites.** A "Download this video" button appears on videos in Chrome, Edge and Brave. Pick any quality, from 4K down to audio only.
-- **Takes over browser downloads.** Click a download link and Download Manager asks where to save it and what to call it, then downloads it instead of the browser.
-- **Fast and resumable.** Up to 8 connections per file. Pause and resume, even after a restart.
-- **Runs in the tray** and starts with Windows.
+- **Takes over browser downloads, like IDM.** Click any download link and Download Manager asks for the name and folder, then downloads it instead of the browser.
+- **Fast.** Up to 8 connections per file.
+- **Resumable.** Pause and resume, even after a restart or a dropped connection.
+- **Sorted automatically.** Videos, music, documents, archives and programs go into their own folders.
+- **Stays out of the way.** Runs in the tray and starts with Windows.
 - **Nothing extra to install.** Everything it needs is included.
-- **No admin rights needed.**
+- **No admin rights needed.** Installs for your Windows user only.
+
+## Screenshots
+
+| Pick a quality | Your downloads |
+|---|---|
+| <img src="images/quality-menu.png" alt="Quality menu"> | <img src="images/app-window.png" alt="App window"> |
+
+| Download File Info | Progress (8 connections) | Download complete |
+|---|---|---|
+| <img src="images/download-file-info.png" alt="Download File Info"> | <img src="images/progress.png" alt="Progress"> | <img src="images/complete.png" alt="Download complete"> |
 
 ## Install
 
-1. Download **DownloadManager-Setup.exe** from [Releases](../../releases/latest).
-2. Run it. If Windows shows "Windows protected your PC", click **More info** → **Run anyway**. This appears because the installer isn't code-signed.
-3. At the end, leave **Start Download Manager** ticked. The **Add to browsers** guide opens and walks you through adding the button to each browser on your PC (about 30 seconds per browser).
+1. Download **[DownloadManager-Setup.exe](https://github.com/aelbassuony/download-manager/releases/latest/download/DownloadManager-Setup.exe)**.
+2. Run it. If Windows shows **"Windows protected your PC"**, click **More info** → **Run anyway**. This appears because the installer isn't code-signed yet.
+3. Leave **Start Download Manager** ticked at the end. The **Add to browsers** guide opens and walks you through each browser on your PC (about 30 seconds per browser).
 
-**Requirements:** Windows 10 or 11 (64-bit).
+<p align="center"><img src="images/add-to-browsers.png" alt="Add to browsers guide" width="560"></p>
+
+**Works with:** Chrome, Edge, Brave, Opera, Vivaldi · **Requires:** Windows 10 or 11 (64-bit)
 
 ## Uninstall
 
@@ -27,4 +47,4 @@ Settings → Apps → Download Manager → Uninstall. Then remove the extension 
 
 Download Manager includes [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [FFmpeg](https://ffmpeg.org) (LGPL-3.0) and [Deno](https://deno.com) (MIT). Their licence texts are in the [LICENSES](LICENSES) folder and are installed with the app.
 
-Download only content you have the right to download.
+Please download only content you have the right to download.
