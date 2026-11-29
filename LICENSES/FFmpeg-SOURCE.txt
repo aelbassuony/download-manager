@@ -1,0 +1,8 @@
+Download Manager ships ffmpeg.exe and ffprobe.exe unmodified, from the LGPL-3.0 build:
+  BtbN/FFmpeg-Builds, release autobuild-2026-11-28-13-45
+  https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-11-28-13-45
+  file ffmpeg-n8.1.3-1004-g8524289d26-win64-lgpl-8.1.zip
+Corresponding source: FFmpeg commit 8524289d26
+  https://github.com/FFmpeg/FFmpeg/tree/8524289d26
+Build scripts: https://github.com/BtbN/FFmpeg-Builds
+The full LGPL-3.0 text is installed with the app as LICENSES\LICENSE-FFmpeg-LGPL-3.0.txt.
